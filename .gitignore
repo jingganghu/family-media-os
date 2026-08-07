@@ -1,0 +1,11 @@
+node_modules/
+dist/
+data/index.json
+data/auth.json
+data/storage.json
+data/.uploads/
+data/previews/
+data/photos/*
+!data/photos/.gitkeep
+.DS_Store
+*.log

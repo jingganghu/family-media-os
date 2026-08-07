@@ -1,0 +1,20 @@
+Third-party runtime components
+
+Node.js
+- Project: https://nodejs.org/
+- License: MIT and bundled third-party licenses
+- License information: https://github.com/nodejs/node/blob/main/LICENSE
+
+FFmpeg binary from ffmpeg-static
+- Package: ffmpeg-static 5.3.0
+- Project: https://ffmpeg.org/
+- Package license: GPL-3.0-or-later
+- Source package: https://github.com/eugeneware/ffmpeg-static
+
+FFprobe binary from @ffprobe-installer/ffprobe
+- Package: @ffprobe-installer/ffprobe 2.1.2
+- Project: https://ffmpeg.org/
+- Package license: LGPL-2.1
+- Source package: https://github.com/kribblo/node-ffprobe-installer
+
+Redistribution must comply with the licenses above. Review the linked license texts before public distribution.
